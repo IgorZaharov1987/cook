@@ -8,6 +8,8 @@ An agent skill for ambitious visual builds that have to hold up next to referenc
 
 [Install](#install) | [Quick start](#quick-start) | [The Cook Loop](#the-cook-loop) | [Made with this](#made-with-this)
 
+[![Sponsor Leon Lin on GitHub](.github/sponsor.svg)](https://github.com/sponsors/Leonxlnx)
+
 </div>
 
 ## Install
